@@ -1,0 +1,50 @@
+.category_bar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.category_container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  gap: 28px;
+  padding: 14px 20px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* Hide scrollbar */
+.category_container::-webkit-scrollbar {
+  display: none;
+}
+
+.category_link {
+  position: relative;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+  padding-bottom: 6px;
+  transition: color 0.2s ease;
+}
+
+.category_link:hover {
+  color: #b0007a;
+}
+
+/* Active underline */
+.category_link.active {
+  color: #b0007a;
+}
+
+.category_link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 3px;
+  background-color: #b0007a;
+  border-radius: 2px;
+}
