@@ -1,8 +1,8 @@
 import css from "./ItemCard.module.css";
 
-const ItemCard = ({ cardData }) => {
+const ItemCard = ({ cardData , handleRedirectToDetailPage }) => {
     return (
-        <div className={css.Item_card}>
+        <div className={css.Item_card} onClick={()=>handleRedirectToDetailPage(cardData)}>
             <img src={cardData.img} alt="item image" />
 
             <div className={css.Item_card_content}>
