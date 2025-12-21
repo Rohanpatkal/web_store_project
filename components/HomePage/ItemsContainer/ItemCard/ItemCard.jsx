@@ -1,21 +1,21 @@
-import css from "./ItemCard.module.css"
+import css from "./ItemCard.module.css";
 
-const ItemCard = () => {
-    return <>
-        <div>
-            <div>
-                <img src="https://images.meesho.com/images/marketing/1744634835018.webp" alt="item image" />
+const ItemCard = ({ cardData }) => {
+    return (
+        <div className={css.Item_card}>
+            <img src={cardData.img} alt="item image" />
+
+            <div className={css.Item_card_content}>
+                <h2>{cardData.title}</h2>
+                <span>{cardData.price}</span>
             </div>
-            <div>
-                <h2>item heading</h2>
-                <span>price $20</span>
-            </div>
-            <div>
-                <h2>ADD TO </h2>
-                <img src="./heart." alt="like" />
+
+            <div className={css.Item_card_footer}>
+                <h2>ADD TO CART</h2>
+                <img src="/heart.png" alt="like" />
             </div>
         </div>
-    </>
-}
+    );
+};
 
 export default ItemCard;
