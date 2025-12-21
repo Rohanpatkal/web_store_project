@@ -1,0 +1,146 @@
+.cartPage {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.pageTitle {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Layout */
+.cartLayout {
+  display: flex;
+  gap: 30px;
+}
+
+/* Cart Items */
+.cartItems {
+  flex: 2;
+}
+
+.cartItem {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.cartItem img {
+  max-width: 120px;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Item Details */
+.itemDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itemDetails h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.price {
+  font-weight: bold;
+  color: #388e3c;
+}
+
+/* Quantity */
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+}
+
+/* Summary */
+.summary {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+  height: fit-content;
+}
+
+.summary h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.summaryRow,
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.free {
+  color: #388e3c;
+  font-weight: bold;
+}
+
+.totalRow {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  background: #fb641b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .cartLayout {
+    flex-direction: column;
+  }
+
+  .cartItem {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cartItem img {
+    width: 140px;
+    height: 180px;
+  }
+
+  .quantity {
+    justify-content: center;
+  }
+}

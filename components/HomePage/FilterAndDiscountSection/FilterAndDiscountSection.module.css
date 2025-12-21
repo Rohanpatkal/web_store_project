@@ -1,61 +1,107 @@
-
 .FilterMainContainer {
-    display: flex;
-    margin: 0 auto;
+  display: flex;
+  margin: 0 auto;
+  width: 100%;
 }
 
-.FilterMainContainer .Filter_Categorys {
-    padding: 10px;
-}
-
+/* Discount section */
 .Filter_discount {
-    width: 300px;
-    text-align: center;
-    background: rgb(178, 17, 33);
-    color: white;
-    display: flex;
-    margin: 0px;
+  width: 300px;
+  text-align: center;
+   background-color: orange;
+  /* background: rgb(178, 17, 33); */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .Filter_discount_child {
-    align-items: center;
-    justify-content: center;
-    width: 100%;
+  width: 100%;
 }
 
+.Filter_discount_child_image {
+  width: 280px;
+  max-width: 100%;
+}
+
+/* Categories section */
 .Filter_Categorys {
-    display: flex;
-    gap: 40px;
-    padding: 10px;
-    width: 100%;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(#c50598, #580244);
-
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(#c50598, #580244);
 }
 
-.Filter_discount_child_image{
-    width: 280px;
-}
-
-.filterCard{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+/* Cards */
+.filterCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .filterCardImage {
-    width: 125px;
+  width: 125px;
+  max-width: 100%;
 }
 
-.filterCard .filterCardParagraph {
-    border: 3px solid #000;
-    padding: 3px;
-    text-align: center;
-    border-radius: 5px;
-    background-color: white;
-    border-color: rgb(255, 133, 2);
-    color: #580244;
-    font-weight: bolder;
+.filterCardParagraph {
+  border: 3px solid rgb(255, 133, 2);
+  padding: 6px 8px;
+  text-align: center;
+  border-radius: 5px;
+  background-color: white;
+  color: #580244;
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+
+@media (max-width: 600px) {
+  .FilterMainContainer {
+    flex-direction: column;
+  }
+
+  .Filter_discount {
+    width: 100%;
+  }
+
+  .Filter_discount_child_image {
+    width: 90%;
+  }
+
+  .Filter_Categorys {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 16px;
+  }
+
+  .filterCardImage {
+    width: 100px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .FilterMainContainer {
+    flex-direction: column;
+  }
+
+  .Filter_discount {
+    width: 100%;
+  }
+
+  .Filter_Categorys {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .Filter_Categorys {
+    gap: 60px;
+  }
 }
